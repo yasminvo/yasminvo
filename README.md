@@ -1,7 +1,7 @@
 # Hi there, I'm Yasmin 👋
 
-📚 Undergraduate in Computer Science @ UFSCar  
-🎓 Data Engineer Intern @ Bain & Company
+📚 Computer Science @ UFSCar  
+🎓 AI Engineer @ Bain & Company
 
 📊 Passionate about Data Engineering, Pipelines & Cloud  
 🧠 Interests: Data Engineering | Machine Learning | Image Processing  
